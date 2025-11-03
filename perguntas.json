@@ -1,0 +1,162 @@
+[
+  [
+    {
+      "enunciado": "O que é uma variável em programação?",
+      "alternativas": ["Um número fixo", "Um espaço na memória para armazenar valores", "Um comando do sistema", "Um erro no código"],
+      "resposta_correta": 2,
+      "dica": "Serve para guardar informações temporárias.",
+      "nivel": 1
+    },
+    {
+      "enunciado": "Qual símbolo é usado para terminar uma instrução em C?",
+      "alternativas": ["Ponto", "Dois-pontos", "Ponto e vírgula", "Vírgula"],
+      "resposta_correta": 3,
+      "dica": "É um sinal de pontuação usado ao final de cada linha de código.",
+      "nivel": 1
+    }
+  ],
+  [
+    {
+      "enunciado": "Qual tipo de dado em C é usado para armazenar números inteiros?",
+      "alternativas": ["float", "int", "char", "string"],
+      "resposta_correta": 2,
+      "dica": "É uma abreviação de 'integer'.",
+      "nivel": 2
+    },
+    {
+      "enunciado": "Qual comando é usado para exibir texto na tela em C?",
+      "alternativas": ["input()", "echo", "printf()", "print()"],
+      "resposta_correta": 3,
+      "dica": "Começa com a letra 'p' e termina com 'f'.",
+      "nivel": 2
+    }
+  ],
+  [
+    {
+      "enunciado": "Qual função é usada para ler dados do usuário em C?",
+      "alternativas": ["get()", "read()", "scanf()", "input()"],
+      "resposta_correta": 3,
+      "dica": "É o oposto de printf().",
+      "nivel": 3
+    },
+    {
+      "enunciado": "Qual destes é um operador de atribuição?",
+      "alternativas": ["==", "+", "=", "!="],
+      "resposta_correta": 3,
+      "dica": "Usado para armazenar valores em variáveis.",
+      "nivel": 3
+    }
+  ],
+  [
+    {
+      "enunciado": "O que o operador '==' faz em C?",
+      "alternativas": ["Atribui valor", "Compara dois valores", "Soma números", "Multiplica valores"],
+      "resposta_correta": 2,
+      "dica": "Usado em condições para verificar igualdade.",
+      "nivel": 4
+    },
+    {
+      "enunciado": "Como se inicia um comentário de linha única em C?",
+      "alternativas": ["//", "/*", "--", "#"],
+      "resposta_correta": 1,
+      "dica": "É usado também em linguagens como C++ e Java.",
+      "nivel": 4
+    }
+  ],
+  [
+    {
+      "enunciado": "Qual biblioteca é usada para funções de entrada e saída padrão em C?",
+      "alternativas": ["stdlib.h", "stdio.h", "string.h", "math.h"],
+      "resposta_correta": 2,
+      "dica": "É onde printf e scanf são definidos.",
+      "nivel": 5
+    },
+    {
+      "enunciado": "Qual tipo de dado é usado para armazenar um único caractere?",
+      "alternativas": ["string", "int", "char", "float"],
+      "resposta_correta": 3,
+      "dica": "Entre aspas simples, como 'A'.",
+      "nivel": 5
+    }
+  ],
+  [
+    {
+      "enunciado": "Qual comando encerra um programa em C com sucesso?",
+      "alternativas": ["stop()", "break;", "return 0;", "exit;"],
+      "resposta_correta": 3,
+      "dica": "Usado na função main().",
+      "nivel": 6
+    },
+    {
+      "enunciado": "Como declarar uma variável do tipo inteiro chamada 'idade'?",
+      "alternativas": ["int idade;", "idade int;", "var idade;", "numero idade;"],
+      "resposta_correta": 1,
+      "dica": "Tipo primeiro, depois o nome.",
+      "nivel": 6
+    }
+  ],
+  [
+    {
+      "enunciado": "Qual estrutura de controle repete instruções enquanto uma condição é verdadeira?",
+      "alternativas": ["if", "while", "switch", "break"],
+      "resposta_correta": 2,
+      "dica": "Significa 'enquanto'.",
+      "nivel": 7
+    },
+    {
+      "enunciado": "Qual comando em C serve para decidir entre duas opções?",
+      "alternativas": ["for", "while", "if", "switch"],
+      "resposta_correta": 3,
+      "dica": "É o comando condicional mais simples.",
+      "nivel": 7
+    }
+  ],
+  [
+    {
+      "enunciado": "O que significa o operador '!=' em C?",
+      "alternativas": ["Maior que", "Igual a", "Diferente de", "Menor que"],
+      "resposta_correta": 3,
+      "dica": "Usado para testar desigualdade.",
+      "nivel": 8
+    },
+    {
+      "enunciado": "Qual estrutura de repetição é usada para executar um bloco um número fixo de vezes?",
+      "alternativas": ["if", "while", "for", "switch"],
+      "resposta_correta": 3,
+      "dica": "Tem inicialização, condição e incremento.",
+      "nivel": 8
+    }
+  ],
+  [
+    {
+      "enunciado": "Qual operador é usado para adicionar 1 ao valor de uma variável?",
+      "alternativas": ["++", "--", "+=", "="],
+      "resposta_correta": 1,
+      "dica": "É um operador de incremento.",
+      "nivel": 9
+    },
+    {
+      "enunciado": "O que é um algoritmo?",
+      "alternativas": ["Um erro de código", "Um conjunto de instruções para resolver um problema", "Um tipo de dado", "Um compilador"],
+      "resposta_correta": 2,
+      "dica": "É a base da lógica de programação.",
+      "nivel": 9
+    }
+  ],
+  [
+    {
+      "enunciado": "O que faz o comando 'break' em um loop?",
+      "alternativas": ["Reinicia o loop", "Sai do loop", "Pula uma iteração", "Nada"],
+      "resposta_correta": 2,
+      "dica": "Usado para interromper o laço.",
+      "nivel": 10
+    },
+    {
+      "enunciado": "O que faz o comando 'continue'?",
+      "alternativas": ["Sai do programa", "Ignora o restante do bloco e volta ao início do loop", "Para o loop", "Repete o código anterior"],
+      "resposta_correta": 2,
+      "dica": "Pula direto para a próxima iteração.",
+      "nivel": 10
+    }
+  ]
+]
